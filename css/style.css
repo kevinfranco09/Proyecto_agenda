@@ -1,0 +1,98 @@
+/* Configuración de colores y fondo */
+body {
+    background-color: #1a2238; /* Azul muy oscuro de fondo */
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    color: #4fd1c5; /* Color turquesa del título */
+    margin-bottom: 30px;
+}
+
+.dashboard-container {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    max-width: 900px;
+}
+
+/* Tarjetas de los formularios y días */
+.form-section, .days-section {
+    background-color: #2d3748; /* Gris azulado de las tarjetas */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 15px rgba(0,0,0,0.3);
+}
+
+.form-section { flex: 1; }
+.days-section { flex: 1; }
+
+/* Estilo de Inputs y Selects */
+label { display: block; margin: 10px 0 5px; font-size: 0.9em; }
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #4a5568;
+    background-color: #1a2238;
+    color: white;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+.time-group { display: flex; gap: 10px; }
+
+/* Botones con los colores de tu imagen */
+.btn-add {
+    width: 100%;
+    padding: 12px;
+    background-color: #68d391; /* Verde brillante */
+    border: none;
+    border-radius: 8px;
+    color: #1a2238;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-clear {
+    width: 100%;
+    padding: 12px;
+    background-color: #fc8181; /* Rojo/Naranja suave */
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Lista de días */
+ul { list-style: none; padding: 0; }
+
+li {
+    background-color: #4a5568;
+    margin-bottom: 8px;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.85em;
+}
+
+/* Estilo para las actividades que se añadan */
+.activity-item {
+    background-color: #2d3748;
+    border-left: 4px solid #4fd1c5;
+    margin-top: 5px;
+    padding: 5px 10px;
+    font-size: 0.8em;
+    font-weight: normal;
+}

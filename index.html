@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGENDA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>AGENDA</h1>
+    <div class="dashboard-container">
+        <div class="form-section">
+            <h2>Agregar Actividad</h2>
+            <div class="form-group">
+                <label for="day">Día</label>
+                <select id="day">
+                    <option value="lunes">Lunes</option>
+                    <option value="martes">Martes</option>
+                    <option value="miercoles">Miércoles</option>
+                    <option value="jueves">Jueves</option>
+                    <option value="viernes">Viernes</option>
+                    <option value="sabado">Sábado</option>
+                    <option value="domingo">Domingo</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="activity">Actividad</label>
+                <input type="text" id="activity" placeholder="Agregar actividad...">
+            </div>
+            <div class="form-group">
+                <label>Hora</label>
+                <div class="time-group">
+                    <input type="time" id="start-time" value="09:30">
+                    <input type="time" id="end-time" value="12:30">
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="type">Tipo</label>
+                <select id="type">
+                    <option value="estudio">Estudio</option>
+                    <option value="trabajo">Trabajo</option>
+                    <option value="Prioridad">Prioridad</option>
+                </select>
+            </div>
+            <div class="buttons-group">
+                <button class="btn-add" id="btnAdd">Añadir</button>
+                <button class="btn-clear" id="btnClear">Limpiar horario</button>
+            </div>
+        </div>
+
+        <div class="days-section">
+            <ul>
+                <li id="li-lunes">LUNES</li>
+                <li id="li-martes">MARTES</li>
+                <li id="li-miercoles">MIÉRCOLES</li>
+                <li id="li-jueves">JUEVES</li>
+                <li id="li-viernes">VIERNES</li>
+                <li id="li-sabado">SÁBADO</li>
+                <li id="li-domingo">DOMINGO</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
